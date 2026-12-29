@@ -22,6 +22,8 @@ def main() -> None:
     assert "\n" not in LINE
     assert LINE.startswith("You unplug me beside your bed"), "clock speaks"
     assert "daughter's graduation" in LINE, "stakes-max named relationship"
+    assert "charge your phone" in LINE, "replacement mechanism stays concrete"
+    assert LINE.index("unplug") < LINE.index("graduation") < LINE.index("favorite"), "grievance, stakes, punch in that order"
     assert LINE.endswith("pick a favorite child."), "punchline lands last"
     output = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
     os.makedirs(os.path.dirname(os.path.abspath(output)), exist_ok=True)
